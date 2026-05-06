@@ -1,0 +1,27 @@
+# git
+.git
+.gitignore
+
+# ide
+.idea
+.vscode
+
+# build
+#build/
+out/
+
+# gradle
+.gradle
+
+# node
+node_modules/
+
+# env
+.env
+*.env
+
+# system
+.DS_Store
+
+# logs
+*.log
